@@ -1,0 +1,10 @@
+x= "July 24, 2016"
+y= "Febuary 18, 2014"
+z= "August 18, 1967"
+a= "June 15, 1687"
+b="June 16, 2026"
+print(x)
+print(y)
+print(z)
+print(a)
+print(b)
